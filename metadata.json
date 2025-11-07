@@ -1,0 +1,6 @@
+{
+  "name": "Realtime music for VisionFlow",
+  "description": "Fly through the latent space of Lyria RealTime.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
